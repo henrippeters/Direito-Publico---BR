@@ -1,0 +1,100 @@
+{
+  "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html": {
+    "titulo": "Constituição da República Federativa do Brasil de 1988",
+    "sha256": "9af575a08bc74fce65c884bb1e4d53d2ec6aa967cdea3d4a34de545207b09fdc",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html": {
+    "titulo": "Código de Processo Civil · Lei 13.105/2015",
+    "sha256": "0d7f8c9a0f67734cc047c3bea8bfabd57a7823f361d774041e11815822722821",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html": {
+    "titulo": "Lei Complementar 214/2025",
+    "sha256": "dc87a43e7a4c293bc3c47817754286438db33a7c42472eb0400258e7707a2bde",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html": {
+    "titulo": "Código Penal",
+    "sha256": "57547f371c5dd6e609f453397d2098e3930876b03f7233096b0dff907832b3e4",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html": {
+    "titulo": "Código de Processo Penal",
+    "sha256": "e6e68e8afc1da9aeac8970fb106d7d49e88eec11d67db3b704c8c6db65c2fe0f",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html": {
+    "titulo": "Processo administrativo federal",
+    "sha256": "87cd4730fda84e28bdfc490c4cd6635b8eb86c98a4ab2daf29e380eb62c0a80b",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9613-3-marco-1998-372359-normaatualizada-pl.html": {
+    "titulo": "Prevenção à lavagem de dinheiro",
+    "sha256": "4903b5e6bb866411650384b7803de7ec5822d2995d41b1e2e30609be3643d55f",
+    "sha256_anterior": null,
+    "arquivo": "acompanhamento/originais/4903b5e6bb866411650384b7803de7ec5822d2995d41b1e2e30609be3643d55f.html",
+    "data_observacao": "2026-12-03",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/2013/lei-12846-1-agosto-2013-776664-normaatualizada-pl.html": {
+    "titulo": "Responsabilização de pessoas jurídicas",
+    "sha256": "9afe6e1ce1afec52ebbd6ef579f3e8b24f2eaadb238e3d1e6aa9477ec4837301",
+    "sha256_anterior": null,
+    "arquivo": "acompanhamento/originais/9afe6e1ce1afec52ebbd6ef579f3e8b24f2eaadb238e3d1e6aa9477ec4837301.html",
+    "data_observacao": "2026-12-03",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1995/lei-9249-26-dezembro-1995-349062-normaatualizada-pl.html": {
+    "titulo": "Legislação do imposto de renda das pessoas jurídicas",
+    "sha256": "03577f99b22dcfcb376fd0bdf9e7bfb13c62d774080c935db415ac5a481124cd",
+    "sha256_anterior": null,
+    "arquivo": "acompanhamento/originais/03577f99b22dcfcb376fd0bdf9e7bfb13c62d774080c935db415ac5a481124cd.html",
+    "data_observacao": "2026-12-03",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1995/lei-9250-26-dezembro-1995-362566-normaatualizada-pl.html": {
+    "titulo": "Legislação do imposto de renda das pessoas físicas",
+    "sha256": "4c09de8f675241cef52d70a5cbadf69bb613366a64e6ac4fbe3d3252b69a0420",
+    "sha256_anterior": null,
+    "arquivo": "acompanhamento/originais/4c09de8f675241cef52d70a5cbadf69bb613366a64e6ac4fbe3d3252b69a0420.html",
+    "data_observacao": "2026-12-03",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1996/lei-9430-27-dezembro-1996-367738-normaatualizada-pl.html": {
+    "titulo": "Legislação tributária federal",
+    "sha256": "e32de6971982d9bc10ef803b8c6abfdb4df33020ac1eefc8732325855e1a29ac",
+    "sha256_anterior": null,
+    "arquivo": "acompanhamento/originais/e32de6971982d9bc10ef803b8c6abfdb4df33020ac1eefc8732325855e1a29ac.html",
+    "data_observacao": "2026-12-03",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
+  },
+  "https://www2.camara.leg.br/legin/fed/decret/2018/decreto-9580-22-novembro-2018-787360-normaatualizada-pe.html": {
+    "titulo": "Regulamento do imposto sobre a renda",
+    "sha256": "a00fc69696365e121d223ff26f209b9dccb9894278229e09e03c041f98e03e21",
+    "sha256_anterior": null,
+    "arquivo": "acompanhamento/originais/a00fc69696365e121d223ff26f209b9dccb9894278229e09e03c041f98e03e21.html",
+    "data_observacao": "2026-12-03",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
+  },
+  "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-normaatualizada-pe.html": {
+    "titulo": "Regulamento da CBS",
+    "sha256": "8396d56d14fb30a386c7548047701a6c310cb3a60da1a0b6893b6df5b8d90235",
+    "sha256_anterior": null,
+    "arquivo": "acompanhamento/originais/8396d56d14fb30a386c7548047701a6c310cb3a60da1a0b6893b6df5b8d90235.html",
+    "data_observacao": "2026-12-03",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
+  }
+}
