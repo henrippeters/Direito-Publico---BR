@@ -1,0 +1,1075 @@
+{
+  "jurisdicao": "BR",
+  "data": "2026-12-03",
+  "taxonomia_academica": [
+    {
+      "repositorio": "Direito-Publico---BR",
+      "subarea": "Direito Público",
+      "codigo": "6.01.02.00-4",
+      "especialidades": [
+        {
+          "nome": "Direito Tributário",
+          "codigo": "6.01.02.01-2"
+        },
+        {
+          "nome": "Direito Penal",
+          "codigo": "6.01.02.02-0"
+        },
+        {
+          "nome": "Direito Processual Penal",
+          "codigo": "6.01.02.03-9"
+        },
+        {
+          "nome": "Direito Processual Civil",
+          "codigo": "6.01.02.04-7"
+        },
+        {
+          "nome": "Direito Constitucional",
+          "codigo": "6.01.02.05-5"
+        },
+        {
+          "nome": "Direito Administrativo",
+          "codigo": "6.01.02.06-3"
+        },
+        {
+          "nome": "Direito Internacional Público",
+          "codigo": "6.01.02.07-1"
+        }
+      ]
+    }
+  ],
+  "grande_area": "6.00.00.00-7 — Ciências Sociais Aplicadas",
+  "area": "6.01.00.00-1 — Direito",
+  "nota_metodologica": "Os destinos por assunto são escolhas editoriais. A tabela lista 19 especialidades; em Direitos Especiais não há especialidades de quarto nível listadas. Para submissões acadêmicas, verificar as regras do formulário específico.",
+  "fonte_da_tabela": "https://institucional.ufrrj.br/corin/files/2023/05/Tabela-Completa-das-Areas-CAPES.pdf#page=19",
+  "assuntos": [
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Teoria Geral da Constituição",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Comparado",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Estadual",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Municipal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Controle de Constitucionalidade",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direitos e Garantias Fundamentais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Econômico",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Tributário",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Processual",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Organização dos Poderes e do Estado",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Processo Legislativo",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Parlamentar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Eleitoral Constitucional",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Constitucional",
+      "grupo": null,
+      "assunto": "Direito Constitucional Internacional",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Teoria Geral do Direito Administrativo",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Regime Jurídico Administrativo",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Organização Administrativa (Administração Direta e Indireta)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Atos Administrativos",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Processo Administrativo Disciplinar (PAD)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Processo Administrativo Fiscal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Licitações e Contratos Administrativos",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Parcerias Público-Privadas (PPP) e Concessões",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Direito Administrativo Sancionador",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Improbidade Administrativa",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Direito dos Servidores Públicos (Estatutário)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Bens Públicos e Desapropriação",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Intervenção do Estado na Propriedade",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Intervenção do Estado no Domínio Econômico",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Direito Regulatório (Agências Reguladoras)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Direito Administrativo Militar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Direito Administrativo Ambiental",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Direito Administrativo Urbanístico",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Controle da Administração Pública (Tribunais de Contas)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Administrativo",
+      "grupo": null,
+      "assunto": "Terceiro Setor e Parcerias Sociais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Jurisdição e Competência",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Ação e Processo",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Sujeitos do Processo e Litisconsórcio",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Intervenção de Terceiros",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Atos Processuais e Nulidades",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Tutelas Provisórias (Urgência e Evidência)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Processo de Conhecimento e Procedimento Comum",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Provas no Processo Civil",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Sentença e Coisa Julgada",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Cumprimento de Sentença",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Processo de Execução",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Processos nos Tribunais e Meios de Impugnação (Recursos)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Precedentes Judiciais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Ações Constitucionais Cíveis (Mandado de Segurança, Habeas Data, Ação Popular, Ação Civil Pública)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Procedimentos Especiais de Jurisdição Contenciosa",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Procedimentos Especiais de Jurisdição Voluntária",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Juizados Especiais Cíveis e da Fazenda Pública",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Direito Processual Coletivo",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Direito Processual Estrutural",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Geral",
+      "assunto": "Teoria da Norma Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Geral",
+      "assunto": "Teoria Geral do Crime (Fato Típico, Ilicitude, Culpabilidade)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Geral",
+      "assunto": "Concurso de Pessoas",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Geral",
+      "assunto": "Concurso de Crimes",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Geral",
+      "assunto": "Teoria Geral da Pena (Dosimetria, Regimes, Medidas de Segurança)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Geral",
+      "assunto": "Extinção da Punibilidade",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra a Pessoa",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra o Patrimônio",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra a Dignidade Sexual",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra a Administração Pública",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra a Fé Pública",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra a Ordem Tributária",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra o Sistema Financeiro Nacional (Colarinho Branco)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes contra a Ordem Econômica e Relações de Consumo",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes Falimentares",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes Eleitorais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes Ambientais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes de Trânsito",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes Cibernéticos (Informáticos)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes Hediondos",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Lei de Drogas",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Lavagem de Capitais (Branqueamento de Dinheiro)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Organizações Criminosas",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Violência Doméstica e Familiar contra a Mulher (Lei Maria da Penha)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Crimes de Responsabilidade",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Direito Penal Empresarial (Compliance Criminal)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Direito Penal Médico",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Direito Penal Militar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Direito Penal Internacional",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Execução Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Criminologia",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Política Criminal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Penal",
+      "grupo": "Parte Especial e Legislação Extravagante",
+      "assunto": "Vitimologia",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Sistemas Processuais Penais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Investigação Criminal e Inquérito Policial",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Ação Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Jurisdição e Competência Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Questões e Processos Incidentes",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Teoria Geral da Prova Penal e Cadeia de Custódia",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Medidas Cautelares Pessoais (Prisões e Liberdade Provisória)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Medidas Assecuratórias (Sequestro, Hipoteca Legal, Arresto)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Procedimento Comum (Ordinário, Sumário, Sumaríssimo)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Procedimento do Tribunal do Júri",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Procedimentos Especiais Penais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Juizados Especiais Criminais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Acordo de Não Persecução Penal (ANPP) e Colaboração Premiada",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Nulidades no Processo Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Recursos Criminais e Ações Autônomas de Impugnação (Habeas Corpus, Revisão Criminal)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Direito Processual Penal Militar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Processual Penal",
+      "grupo": null,
+      "assunto": "Cooperação Jurídica Internacional em Matéria Penal",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Sistema Tributário Nacional",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Limitações Constitucionais ao Poder de Tributar (Imunidades e Princípios)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Competência Tributária",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Obrigação Tributária",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Crédito Tributário (Lançamento, Suspensão, Extinção, Exclusão)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Garantias e Privilégios do Crédito Tributário",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Administração Tributária (Fiscalização, Dívida Ativa, Certidões)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Tributação federal (IRPF, IRPJ, IPI, IOF, II, IE, ITR e CBS); IBS de competência compartilhada dos estados, municípios e DF",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Impostos Estaduais (ICMS, IPVA, ITCMD)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Impostos Municipais (ISS, IPTU, ITBI)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Taxas e Contribuições de Melhoria",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Contribuições Especiais (Sociais, CIDE, Corporativas)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Empréstimos Compulsórios",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Planejamento Tributário (Elisão Fiscal)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Direito Tributário Internacional (Preços de Transferência, Bitributação, Paraísos Fiscais)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Direito Tributário Aduaneiro",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Contencioso Administrativo Tributário",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Tributário",
+      "assunto": "Processo Judicial Tributário (Execução Fiscal, Ação Anulatória, Mandado de Segurança Tributário)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Atividade Financeira do Estado",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Orçamento Público (PPA, LDO, LOA)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Receita Pública",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Despesa Pública e Precatórios",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Crédito Público e Dívida Pública",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Lei de Responsabilidade Fiscal (LRF)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Tributário e Financeiro",
+      "grupo": "Direito Financeiro",
+      "assunto": "Fiscalização Financeira e Orçamentária",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Sujeitos de Direito Internacional (Estados, Organizações Internacionais)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Fontes do Direito Internacional (Tratados, Costumes, Princípios)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito dos Tratados",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Diplomático e Consular",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Internacional dos Direitos Humanos",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Internacional Humanitário (Direito da Guerra)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Penal Internacional e Tribunais Internacionais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Internacional do Mar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Internacional do Espaço (Direito Espacial)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Internacional Ambiental",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Internacional Econômico e do Comércio (OMC)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito da Integração e Comunitário (União Europeia, Mercosul)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Solução Pacífica de Controvérsias Internacionais",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Público",
+      "assunto": "Direito Migratório e dos Refugiados",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Organização da Justiça Eleitoral",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Direitos Políticos (Capacidade Eleitoral Ativa e Passiva)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Alistamento Eleitoral e Domicílio",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Inelegibilidades e Condições de Elegibilidade",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Partidos Políticos e Federações Partidárias",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Sistemas Eleitorais (Majoritário e Proporcional)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Registro de Candidaturas",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Financiamento de Campanhas e Prestação de Contas",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Propaganda Eleitoral e Poder de Polícia",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Pesquisa Eleitoral",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Crimes Eleitorais e Processo Penal Eleitoral",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Eleitoral",
+      "grupo": null,
+      "assunto": "Ações Eleitorais (AIJE, AIME, RCED, Representações)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Militar",
+      "grupo": null,
+      "assunto": "Organização das Forças Armadas e Forças Auxiliares",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Militar",
+      "grupo": null,
+      "assunto": "Estatuto dos Militares (Hierarquia e Disciplina)",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Militar",
+      "grupo": null,
+      "assunto": "Direito Administrativo Disciplinar Militar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Militar",
+      "grupo": null,
+      "assunto": "Direito Penal Militar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Militar",
+      "grupo": null,
+      "assunto": "Direito Processual Penal Militar",
+      "repositorio": "Direito-Publico---BR"
+    },
+    {
+      "capitulo": "Direito Militar",
+      "grupo": null,
+      "assunto": "Previdência e Remuneração Militar",
+      "repositorio": "Direito-Publico---BR"
+    }
+  ],
+  "originais": [
+    {
+      "titulo": "Constituição da República Federativa do Brasil de 1988",
+      "fonte": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "sha256": "9af575a08bc74fce65c884bb1e4d53d2ec6aa967cdea3d4a34de545207b09fdc",
+      "original_no_zip": "9af575a08bc74fce65c884bb1e4d53d2ec6aa967cdea3d4a34de545207b09fdc.html",
+      "coleta": "2026-12-02T19:57:51.348756+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Código de Processo Civil · Lei 13.105/2015",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html",
+      "sha256": "0d7f8c9a0f67734cc047c3bea8bfabd57a7823f361d774041e11815822722821",
+      "original_no_zip": "0d7f8c9a0f67734cc047c3bea8bfabd57a7823f361d774041e11815822722821.html",
+      "coleta": "2026-12-02T19:57:54.343707+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Lei Complementar 214/2025",
+      "fonte": "https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html",
+      "sha256": "dc87a43e7a4c293bc3c47817754286438db33a7c42472eb0400258e7707a2bde",
+      "original_no_zip": "dc87a43e7a4c293bc3c47817754286438db33a7c42472eb0400258e7707a2bde.html",
+      "coleta": "2026-12-02T19:57:54.853498+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Código Penal",
+      "fonte": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html",
+      "sha256": "57547f371c5dd6e609f453397d2098e3930876b03f7233096b0dff907832b3e4",
+      "original_no_zip": "57547f371c5dd6e609f453397d2098e3930876b03f7233096b0dff907832b3e4.html",
+      "coleta": "2026-12-03T12:20:28.581621+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Código de Processo Penal",
+      "fonte": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html",
+      "sha256": "e6e68e8afc1da9aeac8970fb106d7d49e88eec11d67db3b704c8c6db65c2fe0f",
+      "original_no_zip": "e6e68e8afc1da9aeac8970fb106d7d49e88eec11d67db3b704c8c6db65c2fe0f.html",
+      "coleta": "2026-12-03T12:20:29.518074+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Processo administrativo federal",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html",
+      "sha256": "87cd4730fda84e28bdfc490c4cd6635b8eb86c98a4ab2daf29e380eb62c0a80b",
+      "original_no_zip": "87cd4730fda84e28bdfc490c4cd6635b8eb86c98a4ab2daf29e380eb62c0a80b.html",
+      "coleta": "2026-12-03T12:20:30.447145+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    }
+  ],
+  "orgaos": [
+    "https://github.com/henrippeters/CVM-BR",
+    "https://github.com/henrippeters/BC-BR",
+    "https://github.com/henrippeters/RFB"
+  ],
+  "criterio_de_lacuna": "Cada assunto aguarda inventário e reconciliação do inteiro teor por órgão, território, série e período. Um diploma de partida pode atender a múltiplos assuntos."
+}
