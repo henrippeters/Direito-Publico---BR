@@ -1,59 +1,6 @@
 {
-  "data": "2026-12-04",
+  "data": "2026-12-05",
   "fontes_previstas": 13,
-  "conferidas": 0,
-  "pendencias": [
-    {
-      "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
-      "erro": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html",
-      "erro": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html",
-      "erro": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html",
-      "erro": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html",
-      "erro": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html",
-      "erro": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9613-3-marco-1998-372359-normaatualizada-pl.html",
-      "erro": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://www2.camara.leg.br/legin/fed/lei/2013/lei-12846-1-agosto-2013-776664-normaatualizada-pl.html",
-      "erro": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-9249-26-dezembro-1995-349062-normaatualizada-pl.html",
-      "erro": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-9250-26-dezembro-1995-362566-normaatualizada-pl.html",
-      "erro": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://www2.camara.leg.br/legin/fed/lei/1996/lei-9430-27-dezembro-1996-367738-normaatualizada-pl.html",
-      "erro": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://www2.camara.leg.br/legin/fed/decret/2018/decreto-9580-22-novembro-2018-787360-normaatualizada-pe.html",
-      "erro": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-normaatualizada-pe.html",
-      "erro": "<urlopen error timed out>"
-    }
-  ]
+  "conferidas": 13,
+  "pendencias": []
 }

@@ -1,10 +1,11 @@
 {
   "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html": {
     "titulo": "Constituição da República Federativa do Brasil de 1988",
-    "sha256": "9af575a08bc74fce65c884bb1e4d53d2ec6aa967cdea3d4a34de545207b09fdc",
-    "arquivo": "consultar o manifesto do pacote inicial",
-    "data_observacao": "2026-12-03",
-    "situacao": "bytes coincidentes com o pacote inicial"
+    "sha256": "7c188812ab83991b9482d85a87e3d6eeda58d76046b621b60036afb231f3a93c",
+    "sha256_anterior": "9af575a08bc74fce65c884bb1e4d53d2ec6aa967cdea3d4a34de545207b09fdc",
+    "arquivo": "acompanhamento/originais/7c188812ab83991b9482d85a87e3d6eeda58d76046b621b60036afb231f3a93c.html",
+    "data_observacao": "2026-12-05",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
   },
   "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html": {
     "titulo": "Código de Processo Civil · Lei 13.105/2015",
@@ -91,10 +92,10 @@
   },
   "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-normaatualizada-pe.html": {
     "titulo": "Regulamento da CBS",
-    "sha256": "8396d56d14fb30a386c7548047701a6c310cb3a60da1a0b6893b6df5b8d90235",
-    "sha256_anterior": null,
-    "arquivo": "acompanhamento/originais/8396d56d14fb30a386c7548047701a6c310cb3a60da1a0b6893b6df5b8d90235.html",
-    "data_observacao": "2026-12-03",
+    "sha256": "2ffa59d44feb591351b00dad98f9a97fa2e958388f05ecf53051fa805b9ec2ab",
+    "sha256_anterior": "8396d56d14fb30a386c7548047701a6c310cb3a60da1a0b6893b6df5b8d90235",
+    "arquivo": "acompanhamento/originais/2ffa59d44feb591351b00dad98f9a97fa2e958388f05ecf53051fa805b9ec2ab.html",
+    "data_observacao": "2026-12-05",
     "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
   }
 }
