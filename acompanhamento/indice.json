@@ -44,10 +44,10 @@
   },
   "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9613-3-marco-1998-372359-normaatualizada-pl.html": {
     "titulo": "Prevenção à lavagem de dinheiro",
-    "sha256": "4903b5e6bb866411650384b7803de7ec5822d2995d41b1e2e30609be3643d55f",
-    "sha256_anterior": null,
-    "arquivo": "acompanhamento/originais/4903b5e6bb866411650384b7803de7ec5822d2995d41b1e2e30609be3643d55f.html",
-    "data_observacao": "2026-12-03",
+    "sha256": "c782ae1552008bcabdd007d2fce083b723c032e41f75705cb42c79cb188c8a95",
+    "sha256_anterior": "4903b5e6bb866411650384b7803de7ec5822d2995d41b1e2e30609be3643d55f",
+    "arquivo": "acompanhamento/originais/c782ae1552008bcabdd007d2fce083b723c032e41f75705cb42c79cb188c8a95.html",
+    "data_observacao": "2026-12-11",
     "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
   },
   "https://www2.camara.leg.br/legin/fed/lei/2013/lei-12846-1-agosto-2013-776664-normaatualizada-pl.html": {
