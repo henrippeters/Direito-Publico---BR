@@ -85,10 +85,10 @@
   },
   "https://www2.camara.leg.br/legin/fed/decret/2018/decreto-9580-22-novembro-2018-787360-normaatualizada-pe.html": {
     "titulo": "Regulamento do imposto sobre a renda",
-    "sha256": "7495e85090670623c719e53ff44623858fef9ef2d6d2827aa37a037cd1629e1d",
-    "sha256_anterior": "a00fc69696365e121d223ff26f209b9dccb9894278229e09e03c041f98e03e21",
-    "arquivo": "acompanhamento/originais/7495e85090670623c719e53ff44623858fef9ef2d6d2827aa37a037cd1629e1d.html",
-    "data_observacao": "2026-12-19",
+    "sha256": "a00fc69696365e121d223ff26f209b9dccb9894278229e09e03c041f98e03e21",
+    "sha256_anterior": "7495e85090670623c719e53ff44623858fef9ef2d6d2827aa37a037cd1629e1d",
+    "arquivo": "acompanhamento/originais/a00fc69696365e121d223ff26f209b9dccb9894278229e09e03c041f98e03e21.html",
+    "data_observacao": "2026-12-20",
     "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
   },
   "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-normaatualizada-pe.html": {
