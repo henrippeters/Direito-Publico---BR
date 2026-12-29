@@ -31,10 +31,11 @@
   },
   "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html": {
     "titulo": "Código de Processo Penal",
-    "sha256": "e6e68e8afc1da9aeac8970fb106d7d49e88eec11d67db3b704c8c6db65c2fe0f",
-    "arquivo": "consultar o manifesto do pacote inicial",
-    "data_observacao": "2026-12-03",
-    "situacao": "bytes coincidentes com o pacote inicial"
+    "sha256": "ef024c1fa12330a08e646bc474cb411135f527ef78d6bcdb81584fa1a4c1bed2",
+    "sha256_anterior": "e6e68e8afc1da9aeac8970fb106d7d49e88eec11d67db3b704c8c6db65c2fe0f",
+    "arquivo": "acompanhamento/originais/ef024c1fa12330a08e646bc474cb411135f527ef78d6bcdb81584fa1a4c1bed2.html",
+    "data_observacao": "2026-12-29",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
   },
   "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html": {
     "titulo": "Processo administrativo federal",
